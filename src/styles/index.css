@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Customizações */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  /* Animações personalizadas */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+  }
+
+  /* Componentes reutilizáveis */
+  .section-padding {
+    @apply py-20;
+  }
+
+  .container-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold text-gray-900 mb-6;
+  }
+
+  .section-subtitle {
+    @apply text-xl text-gray-600 max-w-3xl mx-auto;
+  }
+
+  .card-base {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all;
+  }
+
+  .gradient-green {
+    @apply bg-gradient-to-r from-green-600 to-green-700;
+  }
+
+  .text-locar-primary {
+    color: #038242;
+  }
+
+  .bg-locar-primary {
+    background-color: #038242;
+  }
+}
+
+@layer utilities {
+  /* Utilitários personalizados */
+  .text-balance {
+    text-wrap: balance;
+  }
+}
