@@ -1,0 +1,163 @@
+/* Estilos para componentes específicos */
+
+/* Navigation */
+.navbar {
+  @apply fixed top-0 w-full z-50 transition-all duration-300;
+}
+
+.navbar-scrolled {
+  @apply bg-white/95 backdrop-blur-md shadow-lg;
+}
+
+.navbar-transparent {
+  @apply bg-transparent;
+}
+
+.navbar-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.navbar-content {
+  @apply flex justify-between items-center h-20;
+}
+
+/* Hero Section */
+.hero-section {
+  @apply relative min-h-screen flex items-center justify-center text-center;
+}
+
+.hero-background {
+  @apply absolute inset-0 bg-gradient-to-br from-green-200 via-green-400 to-green-800;
+}
+
+.hero-overlay {
+  @apply absolute inset-0 bg-black/20;
+}
+
+.hero-content {
+  @apply relative w-full px-6 sm:px-8 lg:px-12;
+}
+
+.hero-text {
+  @apply max-w-4xl mx-auto text-white;
+}
+
+.hero-title {
+  @apply text-4xl sm:text-5xl md:text-7xl font-bold mb-6 leading-tight;
+}
+
+.hero-subtitle {
+  @apply text-lg sm:text-xl md:text-2xl mb-8 text-green-100 leading-relaxed;
+}
+
+.hero-buttons {
+  @apply flex flex-col sm:flex-row gap-4 justify-center;
+}
+
+.hero-button-primary {
+  @apply px-8 py-4 bg-white text-green-800 font-semibold rounded-xl hover:bg-green-50 transition-all transform hover:scale-105 shadow-xl;
+}
+
+.hero-button-secondary {
+  @apply px-8 py-4 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-green-800 transition-all;
+}
+
+.hero-scroll-icon {
+  @apply absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce;
+}
+
+/* Section Headers */
+.section-header {
+  @apply text-center mb-16;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-bold text-gray-900 mb-6;
+}
+
+.section-subtitle {
+  @apply text-xl text-gray-600 max-w-3xl mx-auto;
+}
+
+/* Service Cards */
+.service-card {
+  @apply bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 hover:shadow-xl transition-all;
+}
+
+.service-icon {
+  @apply w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center text-white mb-6;
+}
+
+.service-title {
+  @apply text-2xl font-bold text-gray-900 mb-4;
+}
+
+.service-description {
+  @apply text-gray-600 mb-6 leading-relaxed;
+}
+
+.service-features {
+  @apply grid grid-cols-2 gap-3;
+}
+
+.service-feature {
+  @apply flex items-center;
+}
+
+.service-feature-icon {
+  @apply w-5 h-5 text-green-600 mr-2 flex-shrink-0;
+}
+
+.service-feature-text {
+  @apply text-sm text-gray-700;
+}
+
+/* Contact Form */
+.contact-form {
+  @apply bg-gray-800 rounded-2xl p-8;
+}
+
+.contact-form-title {
+  @apply text-2xl font-bold mb-6;
+}
+
+.contact-form-input {
+  @apply w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-green-500;
+}
+
+.contact-form-textarea {
+  @apply w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-green-500 resize-none;
+}
+
+.contact-form-button {
+  @apply w-full px-6 py-3 bg-gradient-to-r from-green-600 to-green-700 text-white font-semibold rounded-lg hover:from-green-700 hover:to-green-800 transition-all;
+}
+
+/* Footer */
+.footer {
+  @apply bg-black text-white py-12;
+}
+
+.footer-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.footer-grid {
+  @apply grid md:grid-cols-4 gap-8;
+}
+
+.footer-section-title {
+  @apply text-lg font-semibold mb-4;
+}
+
+.footer-list {
+  @apply space-y-2 text-gray-400;
+}
+
+.footer-link {
+  @apply text-gray-400 hover:text-green-400 transition-colors flex items-center;
+}
+
+.footer-divider {
+  @apply border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm;
+}
